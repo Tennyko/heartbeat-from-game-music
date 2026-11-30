@@ -5,13 +5,14 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Heartbeat from Game Music · Tennyko</title>
 <link rel="stylesheet" href="listening.css?v=20261127-headphones">
+<link rel="stylesheet" href="assets/mix-controls.css?v=20261201">
 </head>
 <body>
-<header><a href="index.html" aria-label="Back to Sound Desk">tennyko<span>.</span></a><small>ARE LISTENING LIBRARY</small></header>
+<header><a href="index.html" aria-label="Back to Sound Desk">tennyko<span>.</span></a><small>LISTENING LIBRARY</small></header>
 <main>
 <div class="lead">
   <div><h1>Heartbeat from Game Music</h1>
-  <p>What if a game’s own soundtrack could follow the player’s heart rate? ARE gradually changes the music’s pace and sound, making room for a heartbeat. We started with a few examples for our poster and are building a listening library across different kinds of game music.</p></div>
+  <p>What if a game’s own soundtrack could follow the player’s heart rate? Our prototype gradually changes the music’s pace and sound, making room for a heartbeat. We started with a few examples for our poster and are building a listening library across different kinds of game music.</p></div>
   <aside class="headphone-guide" aria-labelledby="headphone-heading">
     <h2 id="headphone-heading">Headphones on</h2>
     <div class="headphone-compare">
@@ -27,7 +28,7 @@
     <p>Start low and turn it up gradually. Keep device volume below 60%.</p>
   </aside>
 </div>
-<nav aria-label="Listening guide"><a href="#demo">Poster videos</a><a href="#start">Explore the tracks</a><a href="#notes">Research plans</a><a href="project.html">About ARE</a></nav>
+<nav aria-label="Listening guide"><a href="#demo">Poster videos</a><a href="#start">Explore the tracks</a><a class="try-link" href="#try-mix">Try the mix</a><a href="#notes">Research plans</a><a href="https://doi.org/10.1145/3829333.3847904">Read the poster paper <span aria-hidden="true">↗</span></a></nav>
 <details class="watch listen-module" id="demo">
 <summary>Watch the poster demo · 1 min 32 sec</summary>
 <video controls playsinline preload="none" aria-label="Submitted poster demonstration" src="media/poster-demo.mp4"></video>
@@ -38,17 +39,20 @@
 <video controls playsinline preload="none" aria-label="Submitted full-length audio examples" src="media/audio-examples.mp4"></video>
 <small><a href="https://opengameart.org/content/5-chiptunes-action">Level 1</a> by Juhani Junkala (SubspaceAudio) · CC0</small>
 </details>
+<p class="short-clip-prompt">I know, 17 minutes is a lot. <span aria-hidden="true">🤔</span> <a href="#start">How about 36 seconds? ↓</a></p>
 <section class="listen-module" aria-labelledby="start">
 <small class="clip-topic">CHIPTUNE TRANSITION</small>
 <h2 id="start">When does the heartbeat take the lead?</h2>
 <p>Tap along with the game music. Around 16 seconds in, listen for the low thump. Keep tapping and notice which sound carries the beat toward the end.</p>
 <div class="track"><span class="track-title" id="morph-title">Continuous transition · 36 seconds</span><audio id="morph" aria-labelledby="morph-title" controls preload="metadata" src="media/listening/poster-morph.mp3"></audio></div>
 <p><small><a href="https://opengameart.org/content/5-chiptunes-action">Level 1</a> by Juhani Junkala (SubspaceAudio) · CC0</small></p>
+<p><a class="try-link" href="#try-mix">Try mixing in a heartbeat →</a></p>
 </section>
 <section class="listen-module" aria-labelledby="beat"><small class="clip-topic">BEAT ALIGNMENT</small>
 <h2 id="beat">Same passage. Where does the heartbeat land?</h2>
-<p>Tap the musical beat through both takes. For the first four seconds, timing correction is off. At 0:04 the passage repeats with correction on. Listen for the thump moving closer to your tap.</p>
-<div class="track"><span class="track-title" id="timing-title">Timing off → on · 8 seconds</span><audio id="timing" aria-labelledby="timing-title" controls preload="metadata" src="media/listening/poster-off-on.mp3"></audio></div>
+<p>The music and the heartbeat can move at about the same pace and still land on different beats. We nudge each thump toward the nearest musical beat so the two rhythms have a better chance of lining up. A bigger nudge can bring them closer, but it also takes the heartbeat further from the recorded heart rate. We limit how far each thump can move.</p>
+<div class="track"><span class="track-title" id="timing-title">Correction off → on · 8 seconds</span><audio id="timing" aria-labelledby="timing-title" aria-describedby="beat-hint" controls preload="metadata" src="media/listening/poster-off-on.mp3"></audio></div>
+<p class="listen-hint" id="beat-hint">Tap along with the music. The passage repeats at 0:04 with correction on. Listen for the thump moving closer to your tap.</p>
 <p><small><a href="https://opengameart.org/content/5-chiptunes-action">Level 1</a> by Juhani Junkala (SubspaceAudio) · CC0</small></p>
 <details><summary>Hear each 12-second take separately</summary>
 <div class="pair">
@@ -67,25 +71,63 @@
 <div class="track"><span class="track-title" id="piano-title">Original piano phrase · 36 seconds</span><audio id="piano" aria-labelledby="piano-title" controls preload="none" src="media/listening/piano-original.mp3"></audio></div>
 </details>
 </section>
-<section class="listen-module" aria-labelledby="mix"><small class="clip-topic">MIX BALANCE · SWEPT UP</small>
+<section class="listen-module" aria-labelledby="mix"><small class="clip-topic">SWEPT UP</small>
 <h2 id="mix">How much of the music should stay?</h2>
-<p>Follow the tune behind the heartbeat. Both takes use the same 12 seconds and the same tempo changes. The setting changes how far the music recedes.</p>
+<p>Hear two 12-second mixes. Listen for how far the tune moves into the background, then try adjusting the mix yourself.</p>
 <div class="pair">
 <div class="track"><span class="track-title" id="light-title">More music stays</span><audio id="light" aria-labelledby="light-title" controls preload="none" src="media/listening/swept-light.mp3"></audio></div>
 <div class="track"><span class="track-title" id="strong-title">Music recedes further</span><audio id="strong" aria-labelledby="strong-title" controls preload="none" src="media/listening/swept-strong.mp3"></audio></div>
 </div>
 <small><a href="https://opengameart.org/content/swept-up">Swept Up</a> by Indieteur · CC0</small>
+<details id="try-mix">
+<summary>Try the mix yourself</summary>
+<div id="mix-controls">
+<p class="mix-source">The sliders use a synthesized heartbeat for this demo.</p>
+<div class="volume">
+      <label for="volume">Listening volume <output id="volume-setting" for="volume">50%</output></label>
+      <input id="volume" type="range" min="0" max="100" value="50">
+    </div>
+<div class="adjustment"><h3>What stays?</h3>
+<p>In an early test, pulling the music back too far made the track sound like it was fading out. Leave a strong drumbeat in place and the heartbeat can get lost. We want the system to use each track’s rhythm and sound to choose how much of the music to keep.</p>
+        <label class="slider-label" for="texture">Music texture</label>
+        <input id="texture" type="range" min="0" max="100" value="0">
+        <div class="marks" aria-label="Texture shortcuts">
+          <button type="button" data-texture="0">Full texture</button>
+          <button type="button" data-texture="50">Softened</button>
+          <button type="button" data-texture="100">Heartbeat forward</button>
+        </div>
+        <div class="transport">
+          <button id="shape-play" type="button">▶ Play loop</button>
+          <progress id="shape-position" max="16" value="0" aria-label="Loop position"></progress>
+        </div>
+        <p class="help">Drag while the track plays. Listen to the drum hits and bright notes fade back.</p>
+        <p id="shape-status" role="status" hidden></p>
+</div>
+<div class="adjustment"><h3>When does it enter?</h3>
+<p>Bring the heartbeat in early and it can share the rhythm with the track for longer. Wait a few beats and you have more time to settle into the tune. We want the system to use each track’s beat and phrasing to help pick that moment.</p>
+        <label class="slider-label" for="entry-beat">Heartbeat entry <output id="entry-time" for="entry-beat">3.5 s</output></label>
+        <div class="entry-slider">
+          <div class="entry-dots" aria-hidden="true"></div>
+          <input id="entry-beat" type="range" min="0" max="8" step="1" value="0" aria-valuetext="3.5 seconds" aria-describedby="entry-hint">
+        </div>
+        <div class="endpoints"><span>Earlier</span><span>Later</span></div>
+        <audio id="entry" controls preload="none" aria-label="Heartbeat entry comparison" src="media/mix/audio/earlier.wav"></audio>
+        <p class="help" id="entry-hint">Choose a dot, then play from the start.</p>
+</div>
+</div>
+</details>
+
 </section>
 <section aria-labelledby="notes">
 <h2 id="notes">What we plan to test next</h2>
 <h3>How smooth is the transition?</h3>
-<p>We plan to compare ARE with a simple crossfade, where the music fades down as the heartbeat fades in. Each listener would hear one version of each of six tracks. We’ll vary which version people hear for each track and ask them to rate how continuous the change sounds and how clearly they can hear the heartbeat.</p>
+<p>We plan to compare this transition with a simple crossfade, where the music fades down as the heartbeat fades in. Each listener would hear one version of each of six tracks. We’ll vary which version people hear for each track and ask them to rate how continuous the change sounds and how clearly they can hear the heartbeat.</p>
 <h3>Could it fit a quiet moment in a game?</h3>
 <p>We’d like to try a gradual transition in a rest area after an intense sequence. We could compare the same scene with and without the transition and ask players whether it helps them unwind or pulls their attention away.</p>
 <h3>Could it make play feel more immersive?</h3>
 <p>In a later game prototype, we’d like to compare a soundtrack that responds to the player’s heart rate with a preset version of the same soundtrack. We want to find out when the response makes the scene feel more involving and when the heartbeat becomes distracting.</p>
 </section>
-</main><footer><small>LIU YUXIN 刘宇芯 &nbsp;/&nbsp; ARE</small><a href="index.html">Back to Sound Desk</a></footer>
+</main><footer><small>LIU YUXIN 刘宇芯</small><a href="index.html">Back to Sound Desk</a></footer>
 <script>
 const players = document.querySelectorAll('audio, video');
 for (const player of players) {
@@ -117,5 +159,39 @@ for (const player of players) {
     player.after(message);
   }, {once:true});
 }
+
+const mixPanel = document.querySelector('#try-mix');
+const mixPlay = document.querySelector('#shape-play');
+let mixScripts;
+mixPlay.disabled = true;
+function loadMixScript(src) {
+  return new Promise((resolve, reject) => {
+    const script = document.createElement('script');
+    script.src = src;
+    script.onload = resolve;
+    script.onerror = () => {
+      script.remove();
+      reject(new Error('Could not load ' + src));
+    };
+    document.head.append(script);
+  });
+}
+mixPanel.addEventListener('toggle', () => {
+  if (!mixPanel.open || mixScripts) return;
+  const status = document.querySelector('#shape-status');
+  status.hidden = true;
+  mixScripts = (window.comparisonAudio ? Promise.resolve() : loadMixScript('media/mix/comparison-data.js?v=20261201'))
+    .then(() => loadMixScript('media/mix/compare.js?v=20261201'))
+    .then(() => { mixPlay.disabled = false; })
+    .catch(() => {
+      mixScripts = null;
+      status.textContent = 'The interactive mix could not load. Close and reopen it to try again.';
+      status.hidden = false;
+    });
+});
+for (const link of document.querySelectorAll('a[href="#try-mix"]')) {
+  link.addEventListener('click', () => { mixPanel.open = true; });
+}
+if (location.hash === '#try-mix') mixPanel.open = true;
 </script>
 </body></html>

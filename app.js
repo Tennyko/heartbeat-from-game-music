@@ -60,7 +60,7 @@ function selectVersion(next) {
   artwork.dataset.variant = variant;
   document.querySelector('#art-version').textContent = versions[variant].tag;
   document.querySelector('#record-side').textContent = variant === 'original' ? 'SIDE A' : 'SIDE B';
-  document.querySelector('.record-edition').textContent = variant === 'original' ? 'ARE 001 · ORIGINAL MUSIC' : 'ARE 001 · MUSIC TO HEARTBEAT';
+  document.querySelector('.record-edition').textContent = variant === 'original' ? 'RECORD 001 · ORIGINAL MUSIC' : 'RECORD 001 · MUSIC TO HEARTBEAT';
   document.querySelector('#art-duration').textContent = clock(versions[variant].duration);
   document.querySelector('#track-note').textContent = versions[variant].note;
   document.querySelector('#waveform').src = `assets/wave-${variant}.svg`;
@@ -125,8 +125,8 @@ mascot.addEventListener('click', event => {
 });
 
 const notes = {
-  about: ['NOTEBOOK', 'Yuxin Liu', '<p>My current project, ARE, explores how game music can follow a listener’s heart rate and gradually become a heartbeat-like sound.</p><p>The Sound Desk is where I keep listening studies and notes on things I’m curious about, from sound in games to film, anime and science.</p>'],
-  credits: ['LISTENING NOTES / 16 SEP 2026', 'About this recording.', '<p><strong>Music:</strong> Slowpiano by celestialghost8, from <a href="https://opengameart.org/content/cc0-scraps" target="_blank" rel="noreferrer">CC0 Scraps ↗</a>.</p><p><strong>Original:</strong> 36 seconds. <strong>Transformed:</strong> about 41.66 seconds. Both are unchanged copies of the existing 16 Sep 2026 development files.</p><p>The transformation follows a preset progression, with no live heart-rate input. This example is separate from the poster evaluation. The waveform shows audio amplitude, not measured heart rate.</p><p><small>Icons: Lucide 0.468.0 (ISC). Animation: Anime.js 4.2.2 (MIT). <a href="project.html">More about ARE ↗</a></small></p>'],
+  about: ['NOTEBOOK', 'Yuxin Liu', '<p>My current research explores how game music can follow a listener’s heart rate and gradually become a heartbeat-like sound.</p><p>The Sound Desk is where I keep listening studies and notes on things I’m curious about, from sound in games to film, anime and science.</p>'],
+  credits: ['LISTENING NOTES / 16 SEP 2026', 'About this recording.', '<p><strong>Music:</strong> Slowpiano by celestialghost8, from <a href="https://opengameart.org/content/cc0-scraps" target="_blank" rel="noreferrer">CC0 Scraps ↗</a>.</p><p><strong>Original:</strong> 36 seconds. <strong>Transformed:</strong> about 41.66 seconds. Both are unchanged copies of the existing 16 Sep 2026 development files.</p><p>The transformation follows a preset progression, with no live heart-rate input. This example is separate from the poster evaluation. The waveform shows audio amplitude, not measured heart rate.</p><p><small>Icons: Lucide 0.468.0 (ISC). Animation: Anime.js 4.2.2 (MIT). <a href="https://doi.org/10.1145/3829333.3847904">Read the poster paper ↗</a></small></p>'],
 };
 const dialog = document.querySelector('#info-dialog');
 document.querySelectorAll('[data-dialog]').forEach(button => button.addEventListener('click', () => {
