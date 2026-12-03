@@ -178,3 +178,14 @@ html:has(body.reduce-motion){scroll-behavior:auto}
 }
 .site-header nav .library-link::after { content:none; }
 .site-header nav .library-link:hover { box-shadow:2px 2px var(--ink); }
+.site-identity { min-width:0; }
+.site-contact {
+  display:block;
+  width:fit-content;
+  margin-top:4px;
+  color:#4a5246;
+  font:11px/1.4 var(--sans);
+  text-decoration:underline;
+  text-underline-offset:2px;
+  overflow-wrap:anywhere;
+}
