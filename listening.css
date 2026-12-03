@@ -4,9 +4,11 @@
 body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 var(--sans)}
 main,header,footer{width:min(100% - 36px,880px);margin:auto}
 header,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 0}
-header{border-bottom:1px solid var(--ink)}
-header a{font:italic bold 2rem/.9 Georgia,serif;letter-spacing:-.06em;text-decoration:none}
-header a span{color:#52742a}
+header{border-bottom:1px solid var(--ink);flex-wrap:wrap}
+header .wordmark{font:italic bold 2rem/.9 Georgia,serif;letter-spacing:-.06em;text-decoration:none}
+header .wordmark span{color:#52742a}
+header nav{margin:0}
+header nav a[aria-current="page"]{background:var(--green);border-color:var(--ink)}
 small{font:600 .78rem/1.5 Consolas,monospace;letter-spacing:.035em}
 h1,h2,p{margin:0 0 .55em}
 h1{font:normal clamp(2.55rem,8vw,5.15rem)/.97 var(--display);letter-spacing:-.025em;max-width:15ch}

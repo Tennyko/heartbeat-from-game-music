@@ -167,3 +167,14 @@ html:has(body.reduce-motion){scroll-behavior:auto}
   22%,65%{opacity:1}
   100%{opacity:0;transform:translate(var(--note-drift),-18px)}
 }
+
+.site-header nav .library-link {
+  align-self:center;
+  padding:8px 11px;
+  border:1px solid var(--ink);
+  background:var(--ink-green,#a7db59);
+  font-weight:700;
+  white-space:nowrap;
+}
+.site-header nav .library-link::after { content:none; }
+.site-header nav .library-link:hover { box-shadow:2px 2px var(--ink); }
