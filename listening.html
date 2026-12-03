@@ -4,8 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Heartbeat from Game Music · Tennyko</title>
-<link rel="stylesheet" href="listening.css?v=20261203-nav">
+<link rel="stylesheet" href="listening.css?v=20261204-notes">
 <link rel="stylesheet" href="assets/mix-controls.css?v=20261201">
+<script src="assets/guestbook.js?v=20261204" defer></script>
 </head>
 <body>
 <header>
@@ -36,7 +37,7 @@
     <p>Start low and turn it up gradually. Keep device volume below 60%.</p>
   </aside>
 </div>
-<nav aria-label="Listening guide"><a href="#demo">Poster videos</a><a href="#start">Explore the tracks</a><a class="try-link" href="#try-mix">Try the mix</a><a href="#notes">Research plans</a><a href="https://doi.org/10.1145/3829333.3847904">Read the poster paper <span aria-hidden="true">↗</span></a></nav>
+<nav aria-label="Listening guide"><a href="#demo">Poster videos</a><a href="#start">Explore the tracks</a><a class="try-link" href="#try-mix">Try the mix</a><a href="#notes">Research plans</a><a href="https://doi.org/10.1145/3829333.3847904">Read the poster paper <span aria-hidden="true">↗</span></a><a href="#guestbook">Leave a note</a></nav>
 <details class="watch listen-module" id="demo">
 <summary>Watch the poster demo · 1 min 32 sec</summary>
 <video controls playsinline preload="none" aria-label="Submitted poster demonstration" src="media/poster-demo.mp4"></video>
@@ -134,6 +135,25 @@
 <p>We’d like to try a gradual transition in a rest area after an intense sequence. We could compare the same scene with and without the transition and ask players whether it helps them unwind or pulls their attention away.</p>
 <h3>Could it make play feel more immersive?</h3>
 <p>In a later game prototype, we’d like to compare a soundtrack that responds to the player’s heart rate with a preset version of the same soundtrack. We want to find out when the response makes the scene feel more involving and when the heartbeat becomes distracting.</p>
+</section>
+<section id="guestbook" class="listen-module" aria-labelledby="guestbook-title">
+  <h2 id="guestbook-title">Leave a listening note</h2>
+  <p>When did you first hear the heartbeat? Tell me what stood out, or leave a question.</p>
+  <p class="guestbook-help">No sign-in needed. Notes go to my inbox. Please leave out personal details.</p>
+  <form id="listening-note" action="https://formspree.io/f/moewalvv" method="post">
+    <label for="guest-name">Nickname <small>(optional)</small></label>
+    <input id="guest-name" name="nickname" maxlength="40" autocomplete="off">
+    <label for="guest-message">Your note</label>
+    <textarea id="guest-message" name="message" rows="4" maxlength="800" required></textarea>
+    <label class="note-consent"><input type="checkbox" name="may_share" value="yes"> You may share this note and nickname here.</label>
+    <button class="guestbook-send" type="submit" disabled>Send note</button>
+    <p id="note-status" role="status"></p>
+    <noscript><p>Turn on JavaScript to send a note from this page.</p></noscript>
+  </form>
+  <div class="guestbook-notes">
+    <h3>Notes from listeners</h3>
+    <p>No shared notes yet.</p>
+  </div>
 </section>
 </main><footer><small>LIU YUXIN 刘宇芯</small><a href="index.html">Back to Sound Desk</a></footer>
 <script>

@@ -77,3 +77,17 @@ details[open] summary{margin-bottom:6px}
 a{color:inherit;text-underline-offset:3px}
 @media(max-width:600px){.pair{grid-template-columns:1fr;gap:0}header small{max-width:18ch;text-align:right}}
 @media(prefers-reduced-motion:reduce){.track:has(audio[data-playing]) .track-title::before{animation:none}}
+
+#listening-note{display:grid;gap:7px;max-width:37rem;margin-top:16px}
+#listening-note label{font-weight:700}
+#listening-note small{font:inherit;font-weight:400;color:#50584d}
+#listening-note input:not([type=checkbox]),#listening-note textarea{width:100%;border:1px solid var(--ink);padding:8px 10px;background:#fffef8;color:var(--ink);font:inherit}
+#listening-note textarea{resize:vertical}
+#listening-note .note-consent{display:flex;align-items:center;gap:8px;font-weight:400;padding:5px 0;cursor:pointer}
+#listening-note input[type=checkbox]{accent-color:#49652c}
+.guestbook-send{justify-self:start;border:1px solid var(--ink);background:var(--green);color:var(--ink);font:700 1rem var(--sans);min-height:44px;padding:7px 12px;cursor:pointer}
+.guestbook-send:disabled{opacity:.6;cursor:default}
+.guestbook-send:hover:not(:disabled){box-shadow:2px 2px var(--ink)}
+.guestbook-help,#note-status{color:#50584d;font-size:.92rem}
+#note-status:empty{margin:0}
+.guestbook-notes{margin-top:16px;border-top:1px solid var(--line)}
